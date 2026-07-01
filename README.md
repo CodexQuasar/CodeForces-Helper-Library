@@ -108,21 +108,4 @@ int main() {
 }
 ```
 
-## Build verification
-
-I compiled and ran the example in `main.cpp`. It produced the following output:
-
-```
-1
-12
-```
-
-These are the expected results from the `DSU` and `Fenwick` examples in `main.cpp`.
-
-## Next steps
-
-- Finish any remaining placeholders (e.g., combinatorics, sieve, matrix utilities).
-- Add unit tests and usage examples for each header.
-- Optionally convert the collection into a single distributable header or package for easier inclusion.
-
 
